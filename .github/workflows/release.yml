@@ -45,4 +45,4 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          gh release update "$GITHUB_REF_NAME" dist/*.tar.gz --title "OpenBoard ${GITHUB_REF_NAME#v}" --generate-notes
+          gh release edit "$GITHUB_REF_NAME" dist/*.tar.gz --title "OpenBoard ${GITHUB_REF_NAME#v}" --generate-notes
